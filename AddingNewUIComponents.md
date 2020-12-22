@@ -16,6 +16,7 @@ When adding new features/ui components to the ```dashboard``` or ```client-displ
 Primarily we rely on the cypress-axe plugin via the ```customA11y``` command. If new UI features or components are being added, make sure that they are either covered by the existing tests in [accessibility_specs.js](https://github.com/NationalSecurityAgency/skills-service/blob/master/e2e-tests/cypress/integration/accessibility_specs.js) or add new tests to [accessibility_specs.js](https://github.com/NationalSecurityAgency/skills-service/blob/master/e2e-tests/cypress/integration/accessibility_specs.js) to ensure that those components are covered. 
 
 ## Tools
+* Note that Wave and Axe extensions may report more issues than the cypress accessibility tests. This is generally due to issues with 3rd party libraries that are out of our control. Configuration for the cypress-axe integration [ignores certain elements](https://github.com/NationalSecurityAgency/skills-service/blob/afdf15a4bbaf42de2731483137fe2d9135fc2e47/e2e-tests/cypress/support/commands.js#L183) that are out of our control
 * [Wave browser extension](https://www.deque.com/axe/browser-extensions/)
 * [Axe browser extension](https://www.deque.com/axe/browser-extensions/)
 * [Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
