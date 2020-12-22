@@ -1,3 +1,3 @@
 Welcome to the skills-service wiki!
 
-* [Adding New UI Components](NewUIComponents)
+* [Adding New UI Components](AddingNewUIComponents)
